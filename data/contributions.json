@@ -1,8 +1,8 @@
 {
   "user": "kimmykimmim",
-  "generated": "2026-12-24",
-  "total": 277,
-  "current_streak": 9,
+  "generated": "2026-12-25",
+  "total": 278,
+  "current_streak": 10,
   "longest_streak": 108,
   "best_day": {
     "date": "2026-09-19",
@@ -22,7 +22,7 @@
     "2026-09": 70,
     "2026-10": 31,
     "2026-11": 78,
-    "2026-12": 22
+    "2026-12": 23
   },
   "days": [
     {
@@ -1867,6 +1867,11 @@
     },
     {
       "date": "2026-12-24",
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-12-25",
       "level": 0,
       "count": 0
     }
